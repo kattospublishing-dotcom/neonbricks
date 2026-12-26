@@ -5,4 +5,5 @@ a{color:#7fefff}main{flex:1;width:100%}.t{max-width:760px;margin:0 auto;padding:
 .h{min-height:86vh;display:grid;place-items:center;text-align:center;padding:40px 20px;background:linear-gradient(#0e0a2266,#0e0a22 96%),url(stadt.webp) center 30%/cover}
 .h img{width:min(560px,88vw);height:auto}.h h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:22px auto 12px;max-width:16em}.h p{max-width:34em;margin:0 auto;font-size:20px;color:#d5cff5}
 .b{display:inline-block;margin-top:26px;padding:14px 30px;border-radius:32px;font-weight:700;background:#3e2f80;border:1px solid #8b7ce0}
+a.b{color:#fff;text-decoration:none}
 footer{text-align:center;padding:22px;border-top:1px solid #362d6b;font-size:16px;color:#b7aee8}footer a{margin:0 10px;display:inline-block;padding:6px 0}
